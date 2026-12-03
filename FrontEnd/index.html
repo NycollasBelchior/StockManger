@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>manager</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+
+</head>
+
+<body>
+    <nav class="cadastro">
+        <h1>cadastrar Produto</h1>
+
+        <div class="nome">
+            <h2>Nome do Produto</h2>
+            <input type="text" id="nome" placeholder="ex: Camisa Polo">
+        </div>
+
+        <div class="categoria">
+            <h2>categoria</h2>
+            <Select id="categoria">
+                <option value="tecnologia">tecnologia</option>
+                <option value="moda">moda</option>
+                <option value="fitness">fitness</option>
+                <option value="culinaria">culinaria</option>
+            </Select>
+        </div>
+
+        <div class="quantidade">
+            <h2>quantidade</h2>
+            <input type="number" placeholder="Quantidade:" id="quantidade">
+        </div>
+
+        <div class="preco">
+            <h2>Preco(R$)</h2>
+            <input type="text" id="preco" placeholder="digite o preço">
+        </div>
+
+        <button class="botao-cadastrar" onclick="cadastrarProduto()">cadastrar</button>
+        
+    </nav>
+
+    <main class="estoque">
+        <div class="Produto">
+            <h1>Produtos em estoque</h1>
+            <div class="dados">
+                
+                <div class="area">
+                    <div class="AreaNome"><h1>Nome</h1></div> 
+                </div>
+
+                <div class="area">
+                    <div class="AreaCategoria"><h1>categoria</h1></div>
+                </div>
+
+                <div class="area">
+                    <div class="AreaQuantidade"><h1>Quantidade</h1></div>
+                </div>
+
+                <div class="area">
+                    <div class="AreaPreco"><h1>Preço</h1></div>
+                </div>
+
+                <div class="area">
+                    <div class="AreaAcoes">
+                        <h1>acoes</h1>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+            <ul class="produtos" id="tabelaProdutos">
+                
+            </ul>
+
+        </div>
+    </main>
+
+</body>
+
+</html>
