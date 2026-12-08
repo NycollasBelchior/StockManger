@@ -46,20 +46,32 @@ input, select{
 
 .area{
     gap: 1px;
-
 }
 
-.produtos{
+.produtos li{
+    align-items: center;
+    justify-content: center;
     background-color: beige;
+    border-radius: 20px;
     display: flex;
-    justify-content: space-between;
+    width: 600px;
+    height: 100px;
+    gap: 110px;
 }
 
 .acoes{
     display: flex;
-    
+    flex-direction: column;
     gap: 10px;
-     
+    justify-content: center;
 }
+
+.acoes button{
+    background-color: cadetblue;
+    padding: 8px;
+    border-radius: 50px;
+}
+
+
 
 
